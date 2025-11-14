@@ -1,0 +1,75 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin:15rem auto;
+    place-content: center;
+ place-items: center;
+    background-color: rgb(1, 1, 76);
+}
+form{
+    width: 40rem;
+    margin: auto;
+}
+.input-field{
+    display: flex;
+    justify-content: space-between;
+
+}
+.btn{
+    padding: 0.5rem 2rem;
+    border-radius: 1rem;
+    margin-left: 1rem;
+    font-size: 1rem;
+    background-color: rgb(2, 161, 108);
+    color: #fff;
+    border: none;
+}
+.btn:hover{
+    background-color: rgb(0, 128, 82);
+    cursor: pointer;
+}
+.check-div{
+    display: flex;
+    align-items: center;
+}
+#inputValue{
+    width: 74%;
+    height: 3rem;
+    padding:0.5rem 1rem ;
+    border-radius: 1rem;
+}
+.main-todo-div{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+      text-decoration: none;
+      list-style: none;
+}
+.todo-list{
+    margin: 2rem 0.5rem;
+    color: #fff;
+}
+li{
+    text-decoration: none;
+    margin-left: 0.5rem;
+    padding: 0;
+}
+.delete-btn{
+    background-color: rgb(255, 0, 0);
+    border: none;
+    padding: 0.2rem 0.5rem;
+    border-radius: 0.5rem;
+    color: #fff;
+    margin-left: 1rem;
+}
+.completed {
+    text-decoration: line-through;
+    color: #fff;
+    opacity: 0.7;
+}
